@@ -4,6 +4,9 @@ A marketing site for a fictional car-matching product, built as a portfolio piec
 The matcher is not a mockup: the scoring model runs in the browser and re-ranks the
 shortlist every time you move a control.
 
+![Otto hero](docs/preview.png)
+
+
 ## Stack
 
 - **React 19 + TypeScript**, bundled with **Vite**
